@@ -1,5 +1,6 @@
 # restriction-enzyme-genotyping
 
+
 # Detecting single-letter DNA changes with restriction enzymes
 
 A small Python (Biopython) simulation testing how often a restriction enzyme
